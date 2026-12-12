@@ -1,4 +1,4 @@
-FROM golang:1.27.4-bookworm AS gateway-builder
+FROM golang:1.27.5-bookworm AS gateway-builder
 WORKDIR /src
 COPY gateway/go.mod gateway/go.sum ./
 RUN go mod download
